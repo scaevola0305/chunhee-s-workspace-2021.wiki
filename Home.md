@@ -55,3 +55,15 @@ cd.. : 상위 폴더로 이동
 Ctrl + + 글자 크게
 
 Ctrl + - 글자 작게
+
+이클립스 프로젝트 관리
+
+project : 하나의 프로그램
+class : 기능
+package : class를 모아둔 단위. 패키지는 2~3단계(xxx.ddd. or xxx.ddd.fff.) 정도 이름을 지정하는 것이 좋음.
+
+이클립스 코드 실행 방법
+1. Run button
+2. Ctrl + F11
+3. 우클릭 후 Run As => Java application 클릭
+
