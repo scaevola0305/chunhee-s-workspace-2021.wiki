@@ -12,6 +12,8 @@ Welcome to the chunhee-s-workspace-2021 wiki!
 
 팀프로젝트 진행 - 협업 중요
 
+제1장 자바프로그래밍 시작하기
+
 javac.exe : 컴파일러
 
 javaw.exe : 실행
@@ -89,8 +91,7 @@ Java의 특징
 컬렉션 : 객체들만 모아서 묶음
 
 
-제2장
-변수와 자료형
+제2장 변수와 자료형
 
 1bit 0
 1byte 00000000
@@ -118,6 +119,8 @@ ex) JAVA_TEST
 타입 이름; //해당 타입의 데이터를 저장할 공간 생성
 이름 = 값; //공간에 값을 저장함
 타입 이름 = 값;
+
+boolean byte short char int(정수) long float double(실수)
 
 = 저장한다, 대입한다. (오른쪽에서 왼쪽으로 저장, 대입!!!!)
 
