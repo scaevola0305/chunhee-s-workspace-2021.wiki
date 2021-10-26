@@ -67,3 +67,10 @@ package : class를 모아둔 단위. 패키지는 2~3단계(xxx.ddd. or xxx.ddd.
 2. Ctrl + F11
 3. 우클릭 후 Run As => Java application 클릭
 
+// 한 줄 주석(comment)
+
+/*
+ 여러 줄 주석
+  */
+
+/** html문서(웹) 주석 */
